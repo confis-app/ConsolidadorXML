@@ -1,0 +1,6 @@
+{
+  "name": "Consolidador de XML NFF",
+  "description": "Consolida arquivos XML de Nota Fiscal Fácil (NFF) em um arquivo nfeProc válido, mantendo a integridade da assinatura digital.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
